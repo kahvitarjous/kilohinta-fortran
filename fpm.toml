@@ -1,0 +1,13 @@
+name = "kilohinta"
+version = "1.0.0"
+license = "MIT"
+author = "Kahvi Tarjous"
+description = "Price-per-kilo (kilohinta) calculations: compare grocery and coffee offers by EUR/kg instead of pack price."
+
+[library]
+source-dir = "src"
+
+[[test]]
+name = "test_kilohinta"
+source-dir = "test"
+main = "test_kilohinta.f90"
